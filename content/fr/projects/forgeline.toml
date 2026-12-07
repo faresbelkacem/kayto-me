@@ -1,0 +1,86 @@
+# Case study (French). English version: ../en/projects/forgeline.toml, same keys.
+
+name = "Forgeline"
+order = 2
+tagline = "Software factory multi-agents : une demande en langage courant devient un changement codé, relu, testé, déployé et réversible."
+status = "Présentation en ligne"
+period = "2026"
+role = "Conception, architecture et développement"
+url = "https://forgeline.kayto.dev"
+url_label = "forgeline.kayto.dev"
+category = "IA · software factory"
+# Up to 3 highlights, shown on the projects page.
+highlights = [
+  "Contrôles déterministes que l'agent ne peut pas contourner",
+  "Relecture par un autre modèle, validation humaine selon le risque",
+  "Plus de 11 000 tests automatisés, dont 690 de bout en bout",
+]
+stack = ["PHP 8.5", "Symfony 7.4", "API Platform", "Temporal", "PostgreSQL", "LiteLLM", "OpenCode", "React", "TypeScript", "Playwright"]
+
+summary = "Des agents (product owner, tech lead, développeur, relecteur, QA) travaillent sur de vrais dépôts GitHub. Des contrôles déterministes, que l'agent ne peut pas contourner, décident de ce qui passe. L'humain valide selon le risque."
+
+[[figure]]
+value = "11 000+"
+label = "tests automatisés, dont 690 de bout en bout"
+
+[[figure]]
+value = "19"
+label = "workflows Temporal"
+
+[[figure]]
+value = "~0,01 $"
+label = "par petite demande"
+
+
+[[section]]
+title = "Le problème"
+text = "Un agent de code produit vite, mais rien ne garantit ce qu'il livre. Pour l'utiliser sur de vrais projets, il faut un cadre : qui décide, qui vérifie, qui peut annuler, combien ça coûte."
+
+[[section]]
+title = "Ce que j'ai décidé"
+points = [
+  "**Garde-fous** : Contrôles déterministes que l'agent ne peut pas contourner : ce sont eux qui décident, pas le modèle.",
+  "**Relecture croisée** : Relecture par un autre modèle que celui qui a codé.",
+  "**Humain dans la boucle** : Validations humaines selon le risque du changement (human-in-the-loop).",
+  "**Coût et isolation** : Plafond de dépense par clé ; agents exécutés dans des conteneurs isolés.",
+  "**Reprise et réversibilité** : Orchestration par workflows Temporal, pour que chaque étape soit reprise après une panne et que tout changement soit réversible.",
+]
+
+[[section]]
+title = "Ce qui a résisté"
+text = ""
+
+[[section]]
+title = "Résultat"
+points = [
+  "Prouvée de bout en bout avec de vrais modèles : pull request, CI, déploiement sur un site de test, mise en ligne, annulation en un clic.",
+  "Plus de 11 000 tests automatisés, dont 690 de bout en bout.",
+  "19 workflows Temporal ; environ 0,01 $ par petite demande.",
+  "Console d'administration en anglais et en français.",
+  "Développée en spec-driven development : PRD, architecture, environ 216 user stories sur 34 epics.",
+]
+
+[[section]]
+title = "Ce que ça montre"
+text = "C'est la suite de ce que j'ai fait chez Chiliz (workflows Temporal d'une software factory, spécifications qui cadrent les agents), poussée jusqu'au code, au déploiement et à l'annulation en un clic."
+
+# Diagram of the "decided" section: one block per layer, each element = "role | tech".
+[[architecture]]
+layer = "Interface"
+elements = ["Console d'administration | React · TypeScript", "Dépôts | GitHub · pull request · CI"]
+
+[[architecture]]
+layer = "Orchestration"
+elements = ["API | PHP 8.5 · Symfony 7.4 · API Platform", "Workflows | Temporal · 19 workflows"]
+
+[[architecture]]
+layer = "Agents"
+elements = ["Agents isolés | OpenCode · conteneurs", "Modèles | LiteLLM · plafond par clé"]
+
+[[architecture]]
+layer = "Socle"
+elements = ["Base de données | PostgreSQL", "Tests | Playwright · 690 de bout en bout"]
+
+[[screenshot]]
+file = "home.webp"
+caption = "Page d'accueil de forgeline.kayto.dev"

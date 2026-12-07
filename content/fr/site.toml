@@ -1,0 +1,87 @@
+# Identity and home page (French). English version: ../en/site.toml, same keys.
+# Text: **bold** and [link](https://...) are allowed.
+# Personal values that must stay out of the repository go in private.toml (git-ignored), e.g. cv_email.
+
+name = "Fares BELKACEM"
+title = "Tech Lead - PHP/Symfony - Architecture logicielle - Agentic Engineering"
+# Sidebar: the role, then one line per specialty.
+role = "Tech Lead"
+specialties = ["PHP/Symfony", "Architecture logicielle", "Agentic Engineering"]
+location = "Lyon - Île-de-France - Remote"
+email = "contact@kayto.dev"
+# Printed by "cat recherche.txt" in the Contact section.
+looking_for = "Tech Lead · PHP/Symfony, Architecture logicielle, Agentic Engineering · Lyon, Île-de-France, Remote"
+# Printed on the CV pages only. Leave empty to keep it off the web.
+phone = ""
+linkedin = "https://www.linkedin.com/in/faresbelkacem"
+# GitHub profile URL, empty = hidden.
+github = "https://github.com/faresbelkacem"
+site = "me.kayto.dev"
+status = "À l'écoute de nouvelles opportunités"
+
+
+# One paragraph per block separated by a blank line. **bold**, *italic*.
+tagline = """
+Tech Lead, 10 ans d'expérience, dont plus de 5 chez Chiliz (Socios.com), avec un solide socle backend et plateforme, et des solutions full-stack livrées de bout en bout.
+
+Passionné d'architecture logicielle, je conçois des systèmes à fort volume (paiements, enchères, finance on-chain) et je les mène jusqu'en production.
+
+J'accompagne les développeurs : bonnes pratiques, revues de code, montée en compétences, amélioration continue.
+
+Acteur majeur du passage de mon équipe au développement agentique (agents IA) : je conçois le harness qui cadre ces agents (spécifications, outillage commun, garde-fous, validations humaines).
+"""
+
+# The "profil.toml" card of the home page: shown as is (key = value; a list is ["a", "b"]).
+[card]
+role = "Tech Lead"
+xp = "10 ans, dont 5+ chez Chiliz (Socios.com)"
+backend = ["PHP 8", "Symfony", "API Platform", "Temporal"]
+architecture = ["DDD", "event-driven", "microservices"]
+donnees = ["PostgreSQL", "Redis"]
+infra = ["AWS", "Docker", "Kubernetes", "CI/CD"]
+js = ["TypeScript", "Node.js", "React"]
+agentique = ["spec-driven development", "human-in-the-loop", "BMAD"]
+ia = ["Claude Code", "MCP", "LiteLLM"]
+domaines = ["paiements", "enchères", "finance on-chain", "fan engagement"]
+equipes = "squad Trading de 5 personnes, 8 ingénieurs sur l'Auction Service"
+langues = ["français", "anglais"]
+base = ["Lyon", "Île-de-France", "Remote"]
+statut = "à l'écoute"
+
+# Home key figures (4 fit one row).
+[[figure]]
+value = "30 000 / min"
+label = "événements traités par le moteur de gamification que j'ai conçu"
+
+[[figure]]
+value = "8"
+label = "ingénieurs dirigés techniquement sur le service d'enchères"
+
+[[figure]]
+value = "1 / jour"
+label = "mise en production dans mon équipe, contre 1 toutes les 2 semaines"
+
+[[figure]]
+value = "~100"
+label = "pools de liquidité DeFi suivis en temps réel par le back-office que j'ai dirigé"
+
+# "How I work": one step per principle.
+[[principle]]
+title = "Cadrer avant de coder"
+text = "Je challenge le besoin avec les Product Owners, puis j'écris la spécification technique et les critères d'acceptation. Ce cadre guide les développeurs comme les agents."
+
+[[principle]]
+title = "Décider sur des preuves"
+text = "Avant de choisir une architecture, je compare. Sur la squad Trading, j'ai développé la même brique en Python/FastAPI et en Symfony, puis retenu Symfony pour son conteneur d'injection de dépendances."
+
+[[principle]]
+title = "Livrer petit et souvent"
+text = "Déploiement continu, staging automatique, tests de bout en bout Playwright pilotés par Claude Code : j'ai accompagné le passage d'une mise en production toutes les 2 semaines à une par jour."
+
+[[principle]]
+title = "Voir la production"
+text = "Pas de mise en ligne sans alertes ni tableaux de bord. Sur la squad Trading, j'ai mis en place le suivi en temps réel là où il n'y en avait pas, puis formé l'équipe."
+
+[[principle]]
+title = "Faire grandir l'équipe"
+text = "One-to-ones réguliers, revues de code où les juniors apprennent à challenger, successeur formé avant mon départ de la squad Payment."

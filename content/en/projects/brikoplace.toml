@@ -1,0 +1,82 @@
+# English version of ../../projects/brikoplace.toml. Keep both files in step.
+
+name = "BrikoPlace"
+order = 1
+tagline = "Marketplace connecting customers with verified tradespeople in Algeria."
+status = "Live"
+period = "Since 02/2026"
+role = "Design and development, from the backend to the mobile app"
+url = "https://brikoplace.com"
+url_label = "brikoplace.com"
+google_play = "https://play.google.com/store/apps/details?id=com.brikoplace.mobile"
+category = "Marketplace · web and mobile"
+highlights = [
+  "Tradespeople portfolios, reviews and quote requests",
+  "Website and mobile app, built mostly with agentic development (BMAD method)",
+  "6,700+ users, with no advertising budget",
+]
+stack = ["Symfony 7.4", "API Platform", "PostgreSQL", "Next.js 16", "Mercure", "React 19", "React Native (Expo)"]
+
+summary = "A customer picks a tradesperson on evidence (portfolio, reviews, quote requests), not on a promise. Website and mobile app, built mostly with agentic development (BMAD method)."
+
+[[figure]]
+value = "6,700+"
+label = "users, including 4,230+ service providers"
+
+[[figure]]
+value = "45,000"
+label = "Google impressions per month, with no advertising budget"
+
+[[figure]]
+value = "58"
+label = "provinces (wilayas) covered, more than 90 services"
+
+[[section]]
+title = "The problem"
+text = "In Algeria, finding a reliable plumber, electrician or builder mostly relies on word of mouth."
+
+[[section]]
+title = "The answer"
+text = "BrikoPlace gives tradespeople a showcase (portfolio, reviews) and gives customers a way to compare and request a quote."
+
+[[section]]
+title = "What I built"
+points = [
+  "**Product**: Tradespeople portfolios, reviews, quote requests; 58 provinces (wilayas) and more than 90 services.",
+  "**Launch**: Website in production since 02/2026, app published on Google Play, Google traffic with no advertising budget.",
+  "**Method**: Mostly agentic development, framed by the BMAD method: PRD, architecture, stories, then reviewed code.",
+]
+
+[[section]]
+title = "The hard part"
+text = ""
+
+[[section]]
+title = "Result"
+points = [
+  "6,700+ users, including 4,230+ service providers.",
+  "58 provinces (wilayas) covered, more than 90 services.",
+  "1,110 visits per month.",
+  "45,000 Google impressions per month.",
+  "Average position 7.1 on Google, with no advertising budget.",
+]
+
+[[section]]
+title = "What it shows"
+text = "I can carry a product end to end: need, architecture, backend, frontend, mobile, launch and SEO, with AI agents as the accelerator and me accountable for quality."
+
+[[architecture]]
+layer = "Clients"
+elements = ["Website | Next.js 16 · React 19", "Mobile app | React Native (Expo) · Google Play"]
+
+[[architecture]]
+layer = "Backend"
+elements = ["API | Symfony 7.4 · API Platform", "Real time | Mercure"]
+
+[[architecture]]
+layer = "Data"
+elements = ["Database | PostgreSQL"]
+
+[[screenshot]]
+file = "home.webp"
+caption = "brikoplace.com home page"

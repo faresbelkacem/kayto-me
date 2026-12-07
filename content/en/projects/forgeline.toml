@@ -1,0 +1,83 @@
+# English version of ../../projects/forgeline.toml. Keep both files in step.
+
+name = "Forgeline"
+order = 2
+tagline = "Multi-agent software factory: a request in plain language becomes a change that is coded, reviewed, tested, deployed and reversible."
+status = "Presentation online"
+period = "2026"
+role = "Design, architecture and development"
+url = "https://forgeline.kayto.dev"
+url_label = "forgeline.kayto.dev"
+category = "AI · software factory"
+highlights = [
+  "Deterministic checks the agent cannot bypass",
+  "Review by another model, human approval based on risk",
+  "More than 11,000 automated tests, including 690 end-to-end",
+]
+stack = ["PHP 8.5", "Symfony 7.4", "API Platform", "Temporal", "PostgreSQL", "LiteLLM", "OpenCode", "React", "TypeScript", "Playwright"]
+
+summary = "Agents (product owner, tech lead, developer, reviewer, QA) work on real GitHub repositories. Deterministic checks, which the agent cannot bypass, decide what goes through. A human approves based on risk."
+
+[[figure]]
+value = "11,000+"
+label = "automated tests, including 690 end-to-end"
+
+[[figure]]
+value = "19"
+label = "Temporal workflows"
+
+[[figure]]
+value = "~$0.01"
+label = "per small request"
+
+[[section]]
+title = "The problem"
+text = "A coding agent produces fast, but nothing guarantees what it delivers. To use it on real projects, you need a framework: who decides, who checks, who can roll back, how much it costs."
+
+[[section]]
+title = "What I decided"
+points = [
+  "**Guardrails**: Deterministic checks the agent cannot bypass: they decide, not the model.",
+  "**Cross-review**: Review by a different model from the one that wrote the code.",
+  "**Human in the loop**: Human approvals based on the risk of the change (human-in-the-loop).",
+  "**Cost and isolation**: Spending cap per key; agents run in isolated containers.",
+  "**Recovery and reversibility**: Orchestration with Temporal workflows, so that each step resumes after a failure and every change is reversible.",
+]
+
+[[section]]
+title = "The hard part"
+text = ""
+
+[[section]]
+title = "Result"
+points = [
+  "Proven end to end with real models: pull request, CI, deployment to a test site, release, one-click rollback.",
+  "More than 11,000 automated tests, including 690 end-to-end.",
+  "19 Temporal workflows; about $0.01 per small request.",
+  "Admin console in English and French.",
+  "Built with spec-driven development: PRD, architecture, about 216 user stories across 34 epics.",
+]
+
+[[section]]
+title = "What it shows"
+text = "It continues what I did at Chiliz (Temporal workflows of a software factory, specifications that frame the agents), taken all the way to code, deployment and one-click rollback."
+
+[[architecture]]
+layer = "Interface"
+elements = ["Admin console | React · TypeScript", "Repositories | GitHub · pull request · CI"]
+
+[[architecture]]
+layer = "Orchestration"
+elements = ["API | PHP 8.5 · Symfony 7.4 · API Platform", "Workflows | Temporal · 19 workflows"]
+
+[[architecture]]
+layer = "Agents"
+elements = ["Isolated agents | OpenCode · containers", "Models | LiteLLM · cap per key"]
+
+[[architecture]]
+layer = "Foundation"
+elements = ["Database | PostgreSQL", "Tests | Playwright · 690 end-to-end"]
+
+[[screenshot]]
+file = "home.webp"
+caption = "forgeline.kayto.dev home page"

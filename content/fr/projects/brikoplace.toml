@@ -1,0 +1,85 @@
+# Case study (French). English version: ../en/projects/brikoplace.toml, same keys.
+
+name = "BrikoPlace"
+order = 1
+tagline = "Marketplace qui met en relation clients et artisans vérifiés, en Algérie."
+status = "En ligne"
+period = "Depuis 02/2026"
+role = "Conception et développement, du backend à l'application mobile"
+url = "https://brikoplace.com"
+url_label = "brikoplace.com"
+google_play = "https://play.google.com/store/apps/details?id=com.brikoplace.mobile"
+category = "Marketplace · web et mobile"
+# Up to 3 highlights, shown on the projects page.
+highlights = [
+  "Portfolios d'artisans, avis et demandes de devis",
+  "Site web et application mobile, développés principalement en agentique (méthode BMAD)",
+  "6 700+ utilisateurs, sans budget publicitaire",
+]
+stack = ["Symfony 7.4", "API Platform", "PostgreSQL", "Next.js 16", "Mercure", "React 19", "React Native (Expo)"]
+
+summary = "Un client trouve un artisan sur des preuves (portfolio, avis, demandes de devis), pas sur une promesse. Site web et application mobile, construits principalement en développement agentique (méthode BMAD)."
+
+[[figure]]
+value = "6 700+"
+label = "utilisateurs, dont 4 230+ prestataires"
+
+[[figure]]
+value = "45 000"
+label = "impressions Google par mois, sans budget publicitaire"
+
+[[figure]]
+value = "58"
+label = "wilayas couvertes, plus de 90 services"
+
+
+[[section]]
+title = "Le problème"
+text = "En Algérie, trouver un plombier, un électricien ou un maçon fiable passe surtout par le bouche-à-oreille."
+
+[[section]]
+title = "La réponse"
+text = "BrikoPlace donne aux artisans une vitrine (portfolio, avis) et aux clients un moyen de comparer et de demander un devis."
+
+[[section]]
+title = "Ce que j'ai construit"
+points = [
+  "**Produit** : Portfolios d'artisans, avis, demandes de devis ; 58 wilayas et plus de 90 services.",
+  "**Mise en ligne** : Site en production depuis 02/2026, application publiée sur Google Play, trafic Google sans budget publicitaire.",
+  "**Méthode** : Développement principalement agentique, cadré par la méthode BMAD : PRD, architecture, stories, puis code relu.",
+]
+
+[[section]]
+title = "Ce qui a résisté"
+text = ""
+
+[[section]]
+title = "Résultat"
+points = [
+  "6 700+ utilisateurs, dont 4 230+ prestataires.",
+  "58 wilayas couvertes, plus de 90 services.",
+  "1 110 visites par mois.",
+  "45 000 impressions Google par mois.",
+  "Position moyenne 7,1 sur Google, sans budget publicitaire.",
+]
+
+[[section]]
+title = "Ce que ça montre"
+text = "Je sais porter un produit de bout en bout : besoin, architecture, backend, front, mobile, mise en ligne et référencement, avec les agents IA comme accélérateur et moi comme responsable de la qualité."
+
+# Diagram of the "built" section: one block per layer, each element = "role | tech".
+[[architecture]]
+layer = "Clients"
+elements = ["Site web | Next.js 16 · React 19", "Application mobile | React Native (Expo) · Google Play"]
+
+[[architecture]]
+layer = "Backend"
+elements = ["API | Symfony 7.4 · API Platform", "Temps réel | Mercure"]
+
+[[architecture]]
+layer = "Données"
+elements = ["Base de données | PostgreSQL"]
+
+[[screenshot]]
+file = "home.webp"
+caption = "Page d'accueil de brikoplace.com"

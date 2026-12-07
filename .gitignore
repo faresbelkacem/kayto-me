@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+.wrangler/
+# personal values kept out of the repository (see content/site.toml)
+content/private.toml
+export/
+content/reserve-*.md

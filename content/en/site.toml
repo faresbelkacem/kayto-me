@@ -1,0 +1,76 @@
+# English version of ../fr/site.toml. Keep both files in step.
+
+name = "Fares BELKACEM"
+title = "Tech Lead - PHP/Symfony - Software Architecture - Agentic Engineering"
+role = "Tech Lead"
+specialties = ["PHP/Symfony", "Software Architecture", "Agentic Engineering"]
+location = "Lyon - Paris area - Remote"
+email = "contact@kayto.dev"
+looking_for = "Tech Lead · PHP/Symfony, Software Architecture, Agentic Engineering · Lyon, Paris area, Remote"
+phone = ""
+linkedin = "https://www.linkedin.com/in/faresbelkacem"
+github = "https://github.com/faresbelkacem"
+site = "me.kayto.dev"
+status = "Open to new opportunities"
+
+tagline = """
+Tech Lead with 10 years of experience, including more than 5 at Chiliz (Socios.com), and a strong backend and platform background, delivering full-stack solutions end-to-end.
+
+Passionate about software architecture, I design high-volume systems (payments, auctions, on-chain finance) and take them all the way to production.
+
+I help developers grow: best practices, code reviews, skills development, continuous improvement.
+
+A key player in my team's move to agentic development (AI agents): I design the harness that frames these agents (specifications, shared tooling, guardrails, human approvals).
+"""
+
+[card]
+role = "Tech Lead"
+xp = "10 years, 5+ at Chiliz (Socios.com)"
+backend = ["PHP 8", "Symfony", "API Platform", "Temporal"]
+architecture = ["DDD", "event-driven", "microservices"]
+data = ["PostgreSQL", "Redis"]
+infra = ["AWS", "Docker", "Kubernetes", "CI/CD"]
+js = ["TypeScript", "Node.js", "React"]
+agentic = ["spec-driven development", "human-in-the-loop", "BMAD"]
+ai = ["Claude Code", "MCP", "LiteLLM"]
+domains = ["payments", "auctions", "on-chain finance", "fan engagement"]
+teams = "Trading squad of 5 people, 8 engineers on the Auction Service"
+languages = ["French", "English"]
+based = ["Lyon", "Paris area", "Remote"]
+status = "open to opportunities"
+
+[[figure]]
+value = "30,000 / min"
+label = "events processed by the gamification engine I designed"
+
+[[figure]]
+value = "8"
+label = "engineers I led technically on the auction service"
+
+[[figure]]
+value = "1 / day"
+label = "production release in my team, up from 1 every 2 weeks"
+
+[[figure]]
+value = "~100"
+label = "DeFi liquidity pools tracked in real time by the back office I led"
+
+[[principle]]
+title = "Frame before coding"
+text = "I challenge the requirements with the Product Owners, then write the technical specification and the acceptance criteria. That framework guides both the developers and the agents."
+
+[[principle]]
+title = "Decide on evidence"
+text = "Before choosing an architecture, I compare. On the Trading squad, I built the same component in Python/FastAPI and in Symfony, then chose Symfony for its dependency injection container."
+
+[[principle]]
+title = "Ship small and often"
+text = "Continuous deployment, automatic staging, Playwright end-to-end tests driven by Claude Code: I supported the move from one production release every 2 weeks to one a day."
+
+[[principle]]
+title = "See production"
+text = "No release without alerts and dashboards. On the Trading squad, I set up real-time monitoring where there was none, then trained the team."
+
+[[principle]]
+title = "Grow the team"
+text = "Regular one-to-ones, code reviews where juniors learn to challenge, and a successor trained before I left the Payment squad."

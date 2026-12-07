@@ -1,0 +1,226 @@
+# English version of ../career.toml. Keep both files in step.
+
+languages = "French - English"
+
+[[job]]
+company = "Chiliz (Socios.com)"
+period = "03/2021 - present"
+context = "Consumer fan engagement platform (Socios.com, fan tokens), payments, then on-chain finance."
+stack = "PHP 8, Symfony 6/7, API Platform, PostgreSQL, Redis, AWS (SQS, SNS, S3), Docker, Kubernetes, CI/CD, TypeScript, Node.js, Python, Datadog, OpenTelemetry, Claude Code, Temporal"
+
+  [[job.role]]
+  title = "Tech Lead"
+  period = "07/2025 - present"
+  stack = "Symfony 7, Symfony UX / Hotwire (Turbo, Stimulus), Tailwind CSS, Python (FastAPI), TypeScript, Node.js, React, PostgreSQL, AWS SNS, Kubernetes (ArgoCD), CI/CD, Datadog, OpenTelemetry, Fireblocks, EVM, Solana, ethers.js, viem, Claude Code, Temporal"
+  summary = [
+    "Designed the architecture and led the Trading squad technically (5 people): back office tracking about a hundred DeFi pools, blockchain indexer (TypeScript, Node.js), DEXs on EVM and Solana through Fireblocks.",
+    "Chose Symfony over Python/FastAPI, after comparing both versions, for its native dependency injection container.",
+    "Coached the developers in regular one-to-ones; challenged requirements with the Product Owners; ran the technical meetings.",
+    "Set up real-time monitoring and Datadog alerts (pending transaction, low liquidity); trained the team to create their own.",
+    "Drove the team's move to agentic development (04/2026), after adopting it myself ahead of the team: shared tooling (skills, agents, workflows, internal marketplace), BMAD method, specifications that frame the agents; designed the Temporal workflows of an AI-agent software factory.",
+    "Supported the move from one production release every 2 weeks to one a day: continuous deployment, Playwright end-to-end tests driven by Claude Code.",
+  ]
+
+    [[job.role.group]]
+    title = "Trading squad (on-chain finance)"
+    points = [
+      "Designed the architecture and led the Trading squad technically (5 people), which I joined at its launch in 04/2025.",
+      "Led the creation of MarketPulse, the squad's back office: tracking of about a hundred DeFi liquidity pools, on-chain transactions (swap, mint, burn), balances and blockchain events; calculation and estimation of trading revenue; EVM and Solana networks.",
+      "Built the first version in Python (Flask, FastAPI) and compared it with a Symfony version; chose Symfony for its native dependency injection container (autowiring, tagged services, service locators).",
+      "Built the back office interface with Symfony UX / Hotwire (Turbo, Stimulus, Live Components), with Chart.js charts: revenue, price and liquidity reports.",
+      "Integrated DEXs on EVM and Solana: Uniswap v3 (through Kayen) and Meteora (DLMM), with Fireblocks for signing and custody of funds.",
+      "Built the blockchain indexer in TypeScript / Node.js (ethers.js, PostgreSQL, AWS SNS, OpenTelemetry, Vitest tests).",
+      "Optimised the DeFi pipeline: RPC call budget kept under control, retries on error, indexer split into 4 pods, scaling on Kubernetes (ArgoCD).",
+      "Set up the reconciliation of pending transactions.",
+      "Added the Solana network and the SOL token to the wallet-service, the microservice that manages user wallets (Chiliz Chain, Ethereum and other EVM networks, Solana).",
+    ]
+
+    [[job.role.group]]
+    title = "Observability"
+    points = [
+      "Set up real-time monitoring of pool liquidity and pending transactions, where there were no alerts and no monitoring: Datadog alerts (transaction pending for more than a minute, low liquidity) and dashboards.",
+      "Trained the team to create their own alerts and monitoring in Datadog. Tools: OpenTelemetry, Datadog, Grafana, Sentry.",
+    ]
+
+    [[job.role.group]]
+    title = "Leadership"
+    points = [
+      "Challenged requirements and priorities with the Product Owners, to focus the team's effort on what brings the most value.",
+      "Ran the technical meetings and architecture discussions; presentations to the team.",
+      "Coached the developers in regular one-to-ones: growth goals, choice of topics, technical challenge.",
+      "Kept contributing directly to the code.",
+    ]
+
+    [[job.role.group]]
+    title = "Agentic development"
+    points = [
+      "Drove the team's move to agentic development (04/2026), after adopting it myself ahead of the team: member of the group in charge of industrialising the AI tools.",
+      "Set up the team's shared AI tooling: skills, agents, workflows and plugins, shared through an internal marketplace of Claude Code plugins.",
+      "Integrated the BMAD method into the team's tools (Claude Code, Cursor).",
+      "Practised spec-driven development: starting from the Product Owners' PRD, wrote the technical specification and the acceptance criteria that frame the agents, then checked their output before the stories were generated.",
+      "Designed the Temporal workflows of an AI-agent software factory: orchestration from ticket to production (plan, code, review), with human approvals (human-in-the-loop).",
+      "Also developed in TypeScript, Node.js and React.",
+    ]
+
+    [[job.role.group]]
+    title = "Production releases"
+    points = [
+      "In charge of the release train's production releases (every 2 weeks), then handed them over to the developers (01/2026).",
+      "Supported the move to continuous deployment (08/2026): from one production release every 2 weeks to one a day, and about ten deployments a day on staging.",
+      "Automatic deployment to staging, Playwright end-to-end tests driven by Claude Code, go-ahead from QA and users before production.",
+    ]
+
+  [[job.role]]
+  title = "Senior Backend Engineer"
+  period = "07/2023 - 06/2025"
+  stack = "PHP 8, Symfony, PostgreSQL, Redis Cluster, PgBouncer, Docker, Kubernetes, AWS, REST APIs, PHPUnit, Behat, Datadog, Sentry"
+  summary = [
+    "Joined the Payment squad as reinforcement, a team in difficulty, then took over the lead; restored best practices and trained my successor.",
+    "Integrated Worldline, PaymentIQ, PayPal, Google Pay and Checkout.com into a centralised backend (Service Locator pattern).",
+    "Led the Auction Service technically (8 engineers), from design to production: concurrency on simultaneous bids, on-the-fly currency conversion.",
+    "Onboarded new joiners, from junior to tech lead, and ran the release train's production releases.",
+  ]
+
+    [[job.role.group]]
+    title = "Payment squad"
+    points = [
+      "Joined as senior reinforcement in a team in difficulty (late deliveries, overly complex architecture), then took over the lead developer role.",
+      "Restored the backend chapter's best practices and a clean architecture; taught juniors to challenge technical choices in code review.",
+      "Trained the developer who took over the lead role when I left for the Trading squad.",
+      "Integrated the payment providers Worldline, PaymentIQ, PayPal, Google Pay and Checkout.com into a centralised backend, with the Service Locator pattern to add a provider without touching the rest; reworked the code and the payment flows with the UX/UI designers.",
+    ]
+
+    [[job.role.group]]
+    title = "Auction Service (token auctions for match-worn shirts and signed items)"
+    points = [
+      "Led the Auction Service technically (8 engineers), from design to production: investigation, design validated by the architect, task creation and allocation, production follow-up.",
+      "Designed a generic, provider-independent service: concurrency on simultaneous bids (locks), opening and closing of auctions, on-the-fly currency conversion, integration through webhooks.",
+    ]
+
+    [[job.role.group]]
+    title = "Cross-team"
+    points = [
+      "Onboarded new joiners, from junior to tech lead: microservices architecture, code, first tasks.",
+      "Ran the release train's production releases every 2 weeks.",
+    ]
+
+  [[job.role]]
+  title = "Backend Engineer"
+  period = "03/2021 - 06/2023"
+  stack = "PHP 8, Symfony, API Platform, Doctrine, Messenger, PostgreSQL, Redis, AWS (SQS, SNS, S3), PHPUnit, Behat, PHPStan, OpenAPI"
+  summary = [
+    "Designed and shipped the gamification engine: 30,000 events per minute, real-time leaderboards.",
+    "Led the reverse auction (falling price); built and optimised the data lake (SNS, SQS, partitioned PostgreSQL).",
+    "Developed the Fan Shop, then took over its design; contributed to the migration to PHP 8.",
+  ]
+
+    [[job.role.group]]
+    title = ""
+    points = [
+      "Designed and shipped the gamification engine: tracking of user actions, points, three types of real-time leaderboards, global rewards with concurrency handling; 30,000 events per minute.",
+      "Led the reverse auction (falling price), a dedicated service: the price drops every minute until the first buyer; timers synchronised between frontend and backend so that the displayed price matches the price applied.",
+      "Built and optimised the fan engagement data lake: event-driven ingestion (AWS SNS and SQS) of thousands of entries per minute, over millions of rows; PostgreSQL indexing and partitioning, archiving to S3, pod autoscaling.",
+      "Developed the Fan Shop (converting tokens into rewards), then took over its design.",
+      "Developed the Admin API, which feeds the dashboards of the Socios.com administrators: marketing campaigns and bonuses, leagues, leaderboards, products, platform settings.",
+      "Contributed to the wallet-service, the microservice that manages user wallets: transaction history with the balance before and after, Fan Shop reward transactions.",
+      "Contributed to the shared foundation: shared Symfony bundles (AWS SQS events with Messenger), OpenAPI contracts, migration to PHP 8, quality bundle shared by all services (custom PHPStan rules).",
+    ]
+
+[[job]]
+company = "SFR"
+period = "09/2016 - 12/2020"
+context = ""
+stack = "Laravel, Symfony, Node.js, Vue.js"
+
+  [[job.role]]
+  title = "Fullstack Developer - work-study, then mid-level developer"
+  short_title = "Fullstack Developer"
+  period = ""
+  summary = [
+    "Designed and built tools to collect and audit telecom network data (Laravel, Vue.js); trained internal teams, supervised interns and work-study students.",
+  ]
+
+    [[job.role.group]]
+    title = ""
+    points = [
+      "Designed and built tools to collect and audit the configuration and performance of the telecom network (Laravel, Symfony, Node.js, Vue.js).",
+      "Rebuilt the web applications in Laravel and Vue.js.",
+      "Trained internal teams in Laravel and Vue.js; supervised interns and work-study students.",
+      "Handled level 3 maintenance, wrote unit and end-to-end tests, migrated servers.",
+    ]
+
+[[skill]]
+name = "Languages"
+short = "PHP, TypeScript, JavaScript, Python, SQL"
+detail = "PHP 8, TypeScript, JavaScript, Python, SQL"
+
+[[skill]]
+name = "Backend"
+short = "Symfony, API Platform, Doctrine, Messenger, Node.js, Temporal, REST, OpenAPI, OAuth2, JWT"
+detail = "Symfony (all versions up to 7.x), API Platform, Doctrine, Messenger, Twig, Laravel, Node.js, Python (FastAPI, Flask, Django as a POC), Temporal, REST, OpenAPI, API-first, OAuth2, JWT"
+
+[[skill]]
+name = "Architecture"
+short = "DDD, Clean Architecture, SOLID, microservices, event-driven, resilience (outbox, idempotency, circuit breaker, retry)"
+detail = "DDD, Clean Architecture, SOLID, DRY, YAGNI, KISS, design patterns, microservices, event-driven architectures, ADR, resilience (outbox pattern, idempotency, circuit breaker, retry, cache)"
+
+[[skill]]
+name = "Data"
+short = "PostgreSQL, MySQL, MongoDB, Redis Cluster, PgBouncer"
+detail = "PostgreSQL (partitioning, indexing, SQL optimisation), MySQL, MongoDB, Redis Cluster, PgBouncer, pgvector"
+
+[[skill]]
+name = "Agentic development"
+short = "spec-driven development, human-in-the-loop, multi-agent orchestration, guardrails, BMAD"
+detail = "agentic engineering, spec-driven development, prompt engineering, human-in-the-loop, guardrails, multi-agent orchestration, BMAD method"
+
+[[skill]]
+name = "AI tools"
+short = "Claude Code, Cursor, Codex, OpenCode, LiteLLM, MCP"
+detail = "Claude Code, Cursor, Codex, Gemini CLI, OpenCode, LiteLLM, MCP, LLM"
+
+[[skill]]
+name = "Infra and DevOps"
+short = "AWS (SQS, SNS, S3), Docker, Kubernetes, ArgoCD, CI/CD (GitLab CI, GitHub Actions)"
+detail = "AWS (SQS, SNS, S3), Docker, Kubernetes, ArgoCD, CI/CD (GitLab CI, GitHub Actions), git, Linux, Bash, systemd, Nginx, Caddy, Proxmox"
+
+[[skill]]
+name = "Observability"
+short = "OpenTelemetry, Datadog, Grafana, Prometheus, Sentry"
+detail = "OpenTelemetry, Datadog, Grafana, Prometheus, Loki, Sentry, incident management, post-mortem"
+
+[[skill]]
+name = "Frontend and mobile"
+short = "React, Next.js, React Native (Expo), Vue.js, Symfony UX / Hotwire (Turbo, Stimulus), Mercure, WebSockets"
+detail = "React, Next.js, React Native (Expo), Vue.js, Symfony UX / Hotwire (Turbo, Stimulus, Live Components), Tailwind CSS, Mercure, WebSockets"
+
+[[skill]]
+name = "Testing and quality"
+short = "PHPUnit, Behat, Playwright, PHPStan, TDD, BDD, code review"
+detail = "PHPUnit, Behat, Playwright, Vitest, Jest, PHPStan, TDD, BDD, code review"
+
+[[skill]]
+name = "Web3"
+short = "EVM, Solana, Uniswap v3, Meteora, Fireblocks"
+detail = "EVM, Solana, Uniswap v3, Meteora, Fireblocks, ethers.js, viem"
+
+[[skill]]
+name = "Methods and leadership"
+short = "technical leadership, technical roadmap, technical debt management, Agile (Scrum, Scrumban, Kanban), mentoring, onboarding"
+detail = "technical leadership, Agile (Scrum, Scrumban, Kanban), pair programming, mob programming, mentoring, onboarding, technical roadmap, technical debt management, estimation, release train, continuous deployment, GDPR, Jira, Linear"
+
+[[education]]
+text = "Master's degree in Computer Networks and Mobile Systems - Avignon Université - 2017"
+
+[[education]]
+text = "Master's degree in Network Administration and Security - University of Béjaïa (Algeria) - 2015"
+
+[[education]]
+text = "Bachelor's degree in Applied Mathematics - University of Béjaïa (Algeria) - 2013"
+
+[[education]]
+text = "Professional Scrum Developer I (scrum.org) - 2020"
+
+[[education]]
+text = "Continuing education: introduction to RAG (retrieval-augmented generation)"
+site = false

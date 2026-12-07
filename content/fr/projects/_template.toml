@@ -1,0 +1,64 @@
+# PROJECT TEMPLATE. Copy this file to <slug>.toml (no leading "_") to publish a project; the slug becomes its URL.
+# Files starting with "_" are not published. An empty field or a section without text is not shown.
+# Text: **bold** and [link](https://...) are allowed.
+# This is the French site: section titles must match the French ones below (English site: The problem, The answer, Result...).
+
+name = "Nom du projet"
+order = 99                      # display order (small = first)
+tagline = "Une phrase : ce que c'est, pour qui."
+status = "En ligne"             # e.g. En ligne, Démo privée, Prototype
+period = "2026"
+role = "Conception, architecture et développement"
+url = ""                        # https://... (empty = no button)
+url_label = "Voir le site"
+category = "Catégorie · type de produit"
+# Up to 3 highlights, shown on the projects page.
+highlights = [
+  "Point clé 1",
+  "Point clé 2",
+  "Point clé 3",
+]
+stack = ["PHP 8.5", "Symfony 7.4", "PostgreSQL"]
+
+# 2 to 4 verifiable figures.
+[[figure]]
+value = "0"
+label = "ce que mesure le chiffre"
+
+summary = "Trois lignes au plus : le problème, la solution, le résultat."
+
+# Suggested sections, in this order (case study format):
+# Le problème - La réponse - Ce que j'ai décidé (or Ce que j'ai construit) - Ce qui a résisté - Résultat - Ce que ça montre
+[[section]]
+title = "Le problème"
+text = ""
+
+[[section]]
+title = "La réponse"
+text = ""
+
+[[section]]
+title = "Ce que j'ai décidé"
+points = []                     # "**Label** : text" gives a titled item
+
+[[section]]
+title = "Ce qui a résisté"
+text = ""
+
+[[section]]
+title = "Résultat"
+points = []
+
+[[section]]
+title = "Ce que ça montre"
+text = ""
+
+# Diagram of the "decided" section: one block per layer, each element = "role | tech".
+# [[architecture]]
+# layer = "Backend"
+# elements = ["API | Symfony 7.4"]
+
+# Screenshots: files in assets/img/<slug>/, with fake or blurred data.
+# [[screenshot]]
+# file = "home.webp"
+# caption = "Page d'accueil"

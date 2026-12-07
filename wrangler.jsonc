@@ -1,0 +1,13 @@
+// Deploys dist/ as a static-assets Cloudflare Worker on a custom domain.
+// Deploy: python3 build.py && npx wrangler deploy
+{
+  "name": "kayto-me",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "workers_dev": false,
+  "routes": [{ "pattern": "me.kayto.dev", "custom_domain": true }]
+}
